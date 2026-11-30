@@ -1,0 +1,14 @@
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\bin\Debug\net9.0\Lab_5_2.exe
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\bin\Debug\net9.0\Lab_5_2.deps.json
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\bin\Debug\net9.0\Lab_5_2.runtimeconfig.json
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\bin\Debug\net9.0\Lab_5_2.dll
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\bin\Debug\net9.0\Lab_5_2.pdb
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\obj\Debug\net9.0\Lab_5_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\obj\Debug\net9.0\Lab_5_2.AssemblyInfoInputs.cache
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\obj\Debug\net9.0\Lab_5_2.AssemblyInfo.cs
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\obj\Debug\net9.0\Lab_5_2.csproj.CoreCompileInputs.cache
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\obj\Debug\net9.0\Lab_5_2.dll
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\obj\Debug\net9.0\refint\Lab_5_2.dll
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\obj\Debug\net9.0\Lab_5_2.pdb
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\obj\Debug\net9.0\Lab_5_2.genruntimeconfig.cache
+C:\Users\zibrov\source\repos\Laba_1\Lab_5_2\obj\Debug\net9.0\ref\Lab_5_2.dll
