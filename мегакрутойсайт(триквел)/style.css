@@ -7,17 +7,17 @@
 body {
     width: 100vw;
     background-color: #ffffff;
-    color: rgb(0, 0, 0);
+    color: #292929;
     font-family: Arial, sans-serif;
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: pink;
+    overflow-x: hidden; /* Убирает случайную горизонтальную прокрутку */
 }
 
 a {
     text-decoration: none;
-    color: rgb(0, 0, 0);
+    color: #292929;
 }
 
 img {
@@ -29,20 +29,19 @@ ul {
     list-style: none;
 }
 
-h1, h2, h3, .title {
-    font-family: Georgia, "Times New Roman", serif;
-}
-
+/* Шапка сайта */
 .header {
     width: 100vw;
-    height: 5vh;
+    height: 9vh;
+    background-color: #ffffff;
     display: flex;
     justify-content: center;
     align-items: center;
+    border-bottom: 0.1vh solid #d6d6d6;
 }
+
 .nav {
-    max-width: 100vw;
-    width: 92%;
+    width: 72vw;
     height: 100%;
     display: flex;
     justify-content: space-between;
@@ -50,22 +49,362 @@ h1, h2, h3, .title {
 }
 
 .logo {
-    width: 62px;
+    width: 4.5vw;
 }
 
 .menu {
     display: flex;
-    gap: 50px;
+    gap: 3.5vw;
     font-size: 15px;
-    justify-content: center;
+    font-weight: 500;
 }
-.section1{
-    height: 90vh;
-    width: 100vw;
-    background-image: url(BG.png);
-}
-.btns{
+
+.btns {
     display: flex;
-    justify-items: end;
-    width: 8%;
+    align-items: center;
+    gap: 1.8vw;
+}
+
+.btn-signin {
+    background: none;
+    border: none;
+    font-size: 15px;
+    color: #292929;
+    cursor: pointer;
+}
+
+.btn-green {
+    background-color: #01996D;
+    color: #ffffff;
+    border: none;
+    border-radius: 0.3vw;
+    width: 9.5vw;
+    height: 5.5vh;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Главный экран */
+.section1 {
+    height: 91vh;
+    width: 100vw;
+    background-image: url("BG.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 72vw;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.content {
+    width: 28vw;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 52px;
+    font-weight: bold;
+    color: #01996D;
+    line-height: 1.15;
+    margin-bottom: 3vh;
+}
+
+.subtitle {
+    font-size: 15px;
+    color: #484848;
+    line-height: 1.6;
+    margin-bottom: 4vh;
+}
+
+.btn-large {
+    width: 11.5vw;
+    height: 6.5vh;
+}
+.section2 {
+    width: 100vw;
+    height: 145vh;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-col {
+    width: 72vw;
+    display: flex;
+    flex-direction: column;
+    gap: 8vh;
+}
+
+.s2-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.s2-title-box {
+    width: 32vw;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5vh;
+}
+
+.s2-tag {
+    font-size: 18px;
+    font-weight: 600;
+    color: #424242;
+}
+
+.s2-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 40px;
+    font-weight: bold;
+    color: #01996D;
+    line-height: 1.3;
+}
+
+.s2-desc {
+    width: 34vw;
+    font-size: 15px;
+    color: #424242;
+    line-height: 1.6;
+}
+
+.s2-cards {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.card {
+    width: 21vw;
+    display: flex;
+    flex-direction: column;
+    gap: 3.5vh;
+}
+
+/* Ступенчатый сдвиг карточек без margin */
+.card-2 {
+    position: relative;
+    top: 25vh;
+}
+
+.card-3 {
+    position: relative;
+    top: 6vh;
+}
+
+.card-header {
+    display: flex;
+    align-items: flex-end;
+}
+
+.card-num {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 110px;
+    line-height: 0.75;
+    color: rgba(1, 153, 109, 0.2);
+    position: relative;
+    z-index: 1;
+}
+
+.card-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    font-weight: bold;
+    color: #000000;
+    position: relative;
+    left: -3.2vw;
+    bottom: 0.5vh;
+    z-index: 2;
+}
+
+.card-text {
+    font-size: 15px;
+    color: #424242;
+    line-height: 1.6;
+}
+
+.card-img {
+    width: 100%;
+    height: 45vh;
+    object-fit: cover;
+    border-radius: 0.8vw;
+}
+.section3 {
+    width: 100vw;
+    height: 92vh;
+    background-color: #245852;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.s3-container {
+    width: 78vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.s3-left {
+    width: 30vw;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3.5vh;
+}
+
+.s3-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 40px;
+    font-weight: bold;
+    color: #ffffff;
+    line-height: 1.3;
+}
+
+.s3-desc {
+    font-size: 16px;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.btn-s3 {
+    width: 12.5vw;
+    height: 6.5vh;
+}
+
+.s3-video {
+    width: 45vw;
+    height: 52vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.s3-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 1vw;
+}
+.section4 {
+    width: 100vw;
+    height: 95vh;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.s4-container {
+    width: 72vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.s4-left {
+    width: 34vw;
+    height: 60vh;
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.s4-main-img {
+    width: 31vw;
+    height: 54vh;
+    object-fit: cover;
+    border-radius: 1vw;
+    position: relative;
+    z-index: 1;
+}
+
+.s4-card-img {
+    width: 15vw;
+    height: 30vh;
+    object-fit: cover;
+    border-radius: 0.4vw;
+    box-shadow: 0 0.5vh 2vh rgba(0, 0, 0, 0.12);
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 2;
+}
+
+.s4-right {
+    width: 32vw;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3vh;
+}
+
+.s4-tag {
+    font-size: 18px;
+    font-weight: 600;
+    color: #424242;
+}
+
+.s4-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 40px;
+    font-weight: bold;
+    color: #01996D;
+    line-height: 1.3;
+}
+
+.s4-desc {
+    font-size: 15px;
+    color: #484848;
+    line-height: 1.6;
+}
+.footer {
+    width: 100vw;
+    height: 58vh;
+    background-color: #245852;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-container {
+    width: 72vw;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5vh;
+}
+
+.footer-logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.footer-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 4vh;
+    font-size: 18px;
+}
+
+.footer-menu a {
+    color: #ffffff;
 }
