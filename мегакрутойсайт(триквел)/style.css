@@ -119,14 +119,18 @@ ul {
     font-weight: bold;
     color: #01996D;
     line-height: 1.15;
-    margin-bottom: 3vh;
+    height: 16vh;
+    display: flex;
+    align-items: flex-start;
 }
 
 .subtitle {
     font-size: 15px;
     color: #484848;
     line-height: 1.6;
-    margin-bottom: 4vh;
+    height: 14vh;
+    display: flex;
+    align-items: flex-start;
 }
 
 .btn-large {
@@ -198,7 +202,6 @@ ul {
     gap: 3.5vh;
 }
 
-/* Ступенчатый сдвиг карточек без margin */
 .card-2 {
     position: relative;
     top: 25vh;
