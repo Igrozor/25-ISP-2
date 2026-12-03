@@ -12,7 +12,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    overflow-x: hidden; /* Убирает случайную горизонтальную прокрутку */
+    overflow-x: hidden; 
 }
 
 a {
@@ -29,7 +29,6 @@ ul {
     list-style: none;
 }
 
-/* Шапка сайта */
 .header {
     width: 100vw;
     height: 9vh;
@@ -59,13 +58,13 @@ ul {
     font-weight: 500;
 }
 
-.btns {
+.knopki {
     display: flex;
     align-items: center;
     gap: 1.8vw;
 }
 
-.btn-signin {
+.knopka_sign {
     background: none;
     border: none;
     font-size: 15px;
@@ -73,7 +72,7 @@ ul {
     cursor: pointer;
 }
 
-.btn-green {
+.knopka_green {
     background-color: #01996D;
     color: #ffffff;
     border: none;
@@ -87,7 +86,6 @@ ul {
     align-items: center;
 }
 
-/* Главный экран */
 .section1 {
     height: 91vh;
     width: 100vw;
@@ -146,34 +144,34 @@ ul {
     align-items: center;
 }
 
-.container-col {
+.container2 {
     width: 72vw;
     display: flex;
     flex-direction: column;
     gap: 8vh;
 }
 
-.s2-top {
+.s2_top {
     width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
 }
 
-.s2-title-box {
+.s2_titlebox {
     width: 32vw;
     display: flex;
     flex-direction: column;
     gap: 1.5vh;
 }
 
-.s2-tag {
+.s2_tag {
     font-size: 18px;
     font-weight: 600;
     color: #424242;
 }
 
-.s2-title {
+.s2_title {
     font-family: Georgia, "Times New Roman", serif;
     font-size: 40px;
     font-weight: bold;
@@ -181,14 +179,14 @@ ul {
     line-height: 1.3;
 }
 
-.s2-desc {
+.s2_desc {
     width: 34vw;
     font-size: 15px;
     color: #424242;
     line-height: 1.6;
 }
 
-.s2-cards {
+.s2_cards {
     width: 100%;
     display: flex;
     justify-content: space-between;
@@ -202,22 +200,22 @@ ul {
     gap: 3.5vh;
 }
 
-.card-2 {
+.card_2 {
     position: relative;
     top: 25vh;
 }
 
-.card-3 {
+.card_3 {
     position: relative;
     top: 6vh;
 }
 
-.card-header {
+.card_header {
     display: flex;
     align-items: flex-end;
 }
 
-.card-num {
+.card_num {
     font-family: Georgia, "Times New Roman", serif;
     font-size: 110px;
     line-height: 0.75;
@@ -226,24 +224,23 @@ ul {
     z-index: 1;
 }
 
-.card-title {
+.card_title {
     font-family: Georgia, "Times New Roman", serif;
     font-size: 22px;
     font-weight: bold;
     color: #000000;
     position: relative;
-    left: -3.2vw;
     bottom: 0.5vh;
     z-index: 2;
 }
 
-.card-text {
+.card_text {
     font-size: 15px;
     color: #424242;
     line-height: 1.6;
 }
 
-.card-img {
+.card_img {
     width: 100%;
     height: 45vh;
     object-fit: cover;
@@ -258,14 +255,14 @@ ul {
     align-items: center;
 }
 
-.s3-container {
+.s3_container {
     width: 78vw;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.s3-left {
+.s3_left {
     width: 30vw;
     display: flex;
     flex-direction: column;
@@ -273,7 +270,7 @@ ul {
     gap: 3.5vh;
 }
 
-.s3-title {
+.s3_title {
     font-family: Georgia, "Times New Roman", serif;
     font-size: 40px;
     font-weight: bold;
@@ -281,18 +278,18 @@ ul {
     line-height: 1.3;
 }
 
-.s3-desc {
+.s3_desc {
     font-size: 16px;
     color: #ffffff;
     line-height: 1.6;
 }
 
-.btn-s3 {
+.btn_s3 {
     width: 12.5vw;
     height: 6.5vh;
 }
 
-.s3-video {
+.s3_video {
     width: 45vw;
     height: 52vh;
     display: flex;
@@ -300,7 +297,7 @@ ul {
     align-items: center;
 }
 
-.s3-img {
+.s3_img {
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -315,14 +312,14 @@ ul {
     align-items: center;
 }
 
-.s4-container {
+.s4_container {
     width: 72vw;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.s4-left {
+.s4_left {
     width: 34vw;
     height: 60vh;
     position: relative;
@@ -330,7 +327,7 @@ ul {
     justify-content: flex-end;
 }
 
-.s4-main-img {
+.s4_mainimg {
     width: 31vw;
     height: 54vh;
     object-fit: cover;
@@ -339,7 +336,7 @@ ul {
     z-index: 1;
 }
 
-.s4-card-img {
+.s4_cardimg {
     width: 15vw;
     height: 30vh;
     object-fit: cover;
@@ -351,7 +348,7 @@ ul {
     z-index: 2;
 }
 
-.s4-right {
+.s4_right {
     width: 32vw;
     display: flex;
     flex-direction: column;
@@ -359,13 +356,13 @@ ul {
     gap: 3vh;
 }
 
-.s4-tag {
+.s4_tag {
     font-size: 18px;
     font-weight: 600;
     color: #424242;
 }
 
-.s4-title {
+.s4_title {
     font-family: Georgia, "Times New Roman", serif;
     font-size: 40px;
     font-weight: bold;
@@ -373,7 +370,7 @@ ul {
     line-height: 1.3;
 }
 
-.s4-desc {
+.s4_desc {
     font-size: 15px;
     color: #484848;
     line-height: 1.6;
