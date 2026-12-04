@@ -1,0 +1,14 @@
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\bin\Debug\net9.0\Lab_10_nasledovanie.exe
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\bin\Debug\net9.0\Lab_10_nasledovanie.deps.json
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\bin\Debug\net9.0\Lab_10_nasledovanie.runtimeconfig.json
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\bin\Debug\net9.0\Lab_10_nasledovanie.dll
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\bin\Debug\net9.0\Lab_10_nasledovanie.pdb
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\obj\Debug\net9.0\Lab_10_nasledovanie.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\obj\Debug\net9.0\Lab_10_nasledovanie.AssemblyInfoInputs.cache
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\obj\Debug\net9.0\Lab_10_nasledovanie.AssemblyInfo.cs
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\obj\Debug\net9.0\Lab_10_nasledovanie.csproj.CoreCompileInputs.cache
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\obj\Debug\net9.0\Lab_10_nasledovanie.dll
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\obj\Debug\net9.0\refint\Lab_10_nasledovanie.dll
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\obj\Debug\net9.0\Lab_10_nasledovanie.pdb
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\obj\Debug\net9.0\Lab_10_nasledovanie.genruntimeconfig.cache
+C:\Users\zibrov\source\repos\Laba_1\Lab_10_nasledovanie\obj\Debug\net9.0\ref\Lab_10_nasledovanie.dll
