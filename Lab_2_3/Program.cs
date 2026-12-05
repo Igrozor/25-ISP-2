@@ -1,5 +1,4 @@
-﻿using System.ComponentModel.Design;
-
+﻿//вариант 9 уровень средний
 try
 {
     Console.WriteLine("Введите число: ");
