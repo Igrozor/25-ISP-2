@@ -1,4 +1,5 @@
-﻿try
+//23 вариант высокий уровень
+try
 {
     Random rnd = new Random();
     int[] mas = new int[rnd.Next(1, 6)];
