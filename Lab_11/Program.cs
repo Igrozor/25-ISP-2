@@ -1,4 +1,5 @@
-﻿Console.Write("Введите дисциплину:");
+//8 вариант базовый уровень
+Console.Write("Введите дисциплину:");
 string sub = Console.ReadLine()!;
 Console.Write("Введите число студентов:");
 int cc = int.Parse(Console.ReadLine()!);
