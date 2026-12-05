@@ -1,4 +1,5 @@
-﻿try
+//2 вариант
+try
 {
     Console.WriteLine("Введите n: ");
     double n = double.Parse(Console.ReadLine());
