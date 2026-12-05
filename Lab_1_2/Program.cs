@@ -1,4 +1,5 @@
-﻿try
+//вариант 28 высокий уровень
+try
 {
     Console.Write("Введите x1, y1: ");
     double x1 = double.Parse(Console.ReadLine());
