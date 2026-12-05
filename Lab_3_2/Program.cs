@@ -1,4 +1,5 @@
-﻿try
+//2 вариант базовый уровень
+try
 {
     Console.WriteLine("Введите 2 числа");
     int a = int.Parse(Console.ReadLine());
