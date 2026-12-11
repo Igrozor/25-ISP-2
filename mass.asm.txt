@@ -1,0 +1,55 @@
+.data
+	numbers sdword -10, 0, 21, -4, 35, 0, 17, 20, 47, -25
+	i dw 0
+	c sdword -5
+	d sdword 40
+
+.code 
+main proc
+	lea rbx, numbers
+	mov i, 0
+	mov eax, 0   
+	mov ecx, 0         
+	mov edx, 0          
+
+for_start:
+	cmp i, 8
+	jnl for_end
+	movzx rsi, i
+	mov edi, [rbx+rsi*4] 
+
+	cmp edi, c
+	jge if_2
+	jmp inc_i
+
+if_2:
+	cmp edi, d
+	jle check_sign
+	jmp inc_i
+
+check_sign:
+	cmp edi, 0
+	jg is_pos
+	jl is_neg
+	inc edx  
+	jmp inc_i
+
+is_pos:
+	inc eax       
+	jmp inc_i
+
+is_neg:
+	inc ecx            
+
+inc_i:
+	inc i
+	jmp for_start
+
+for_end: 
+	imul eax, 100  ;У меня тут в ответе 3 переменные, а мы пока (вроде) умеем выводить только одно значение, так что я все 3 значения поместил в одно. Первое число - положительные, второе - отрицательные, третье - нули
+	imul ecx, 10   
+	add eax, ecx   
+	add eax, edx 
+	ret
+main endp
+end
